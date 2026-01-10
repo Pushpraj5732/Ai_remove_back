@@ -23,6 +23,10 @@ public class AdminPaymentController {
         this.paymentRepo = paymentRepo;
         this.userCreditService = userCreditService;
     }
+    @GetMapping ("/health")
+    public String health() {
+        return "health";
+    }
 
     // ✅ 1️⃣ Get all pending payments
     @GetMapping("/pending")
