@@ -6,7 +6,7 @@ import com.example.bg.service.UserCreditService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/pay")
 public class PaymentController {
